@@ -1,0 +1,16 @@
+<div class="container">
+  <h1>Angular Message App</h1>
+
+  <label for="message">Message to Display</label>
+
+  <input
+    id="message"
+    type="text"
+    [(ngModel)]="message"
+    placeholder="Enter your message"
+  />
+
+  <button (click)="showMessage()">Display Message</button>
+
+  <h2>{{ displayMessage }}</h2>
+</div>
